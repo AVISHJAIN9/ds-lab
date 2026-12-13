@@ -1,0 +1,55 @@
+
+The stack operations are as follows :-
+1)Push	2)Pop	3)Print elements	4)Exit program
+Enter your choice :- 1
+Enter the element to be inserted :- 10
+
+The stack operations are as follows :-
+1)Push	2)Pop	3)Print elements	4)Exit program
+Enter your choice :- 1
+Enter the element to be inserted :- 20
+
+The stack operations are as follows :-
+1)Push	2)Pop	3)Print elements	4)Exit program
+Enter your choice :- 1
+Enter the element to be inserted :- 80
+
+The stack operations are as follows :-
+1)Push	2)Pop	3)Print elements	4)Exit program
+Enter your choice :- 1
+Enter the element to be inserted :- 2
+OVERFLOW : Stack is full
+
+The stack operations are as follows :-
+1)Push	2)Pop	3)Print elements	4)Exit program
+Enter your choice :- 3
+
+Stack elements :- 
+80	20	10	
+
+The stack operations are as follows :-
+1)Push	2)Pop	3)Print elements	4)Exit program
+Enter your choice :- 2
+Element popped = 80
+
+The stack operations are as follows :-
+1)Push	2)Pop	3)Print elements	4)Exit program
+Enter your choice :- 2
+Element popped = 20
+
+The stack operations are as follows :-
+1)Push	2)Pop	3)Print elements	4)Exit program
+Enter your choice :- 2
+Element popped = 10
+
+The stack operations are as follows :-
+1)Push	2)Pop	3)Print elements	4)Exit program
+Enter your choice :- 2
+UNDERFLOW : Stack is empty
+
+The stack operations are as follows :-
+1)Push	2)Pop	3)Print elements	4)Exit program
+Enter your choice :- 4
+
+
+Exiting out of the program......

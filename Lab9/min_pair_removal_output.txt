@@ -1,0 +1,20 @@
+Enter the size of the array :- 4
+Enter the elements :- 5
+2
+3
+1
+Minimum Operations performed = 2
+Forward : 5 <-> 6 <-> NULL
+
+Enter the size of the array :- 3
+Enter the elements :- 1
+2
+2
+Minimum Operations performed = 0
+Forward : 1 <-> 2 <-> 2 <-> NULL
+
+Enter the size of the array :- 2
+Enter the elements :- 5
+2
+Minimum Operations performed = 1
+Forward : 7 <-> NULL

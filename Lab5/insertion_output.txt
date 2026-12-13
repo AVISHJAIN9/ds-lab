@@ -1,0 +1,45 @@
+
+
+1. Insert at Beginning	2. Insert at Middle/Position	3. Insert at End
+4. Display
+5. Exit
+Enter your choice: 1
+Enter data: 5
+
+
+1. Insert at Beginning	2. Insert at Middle/Position	3. Insert at End
+4. Display
+5. Exit
+Enter your choice: 2
+Enter data: 10
+Enter position: 5
+Invalid position!
+
+
+1. Insert at Beginning	2. Insert at Middle/Position	3. Insert at End
+4. Display
+5. Exit
+Enter your choice: 2
+Enter data: 10
+Enter position: 2
+
+
+1. Insert at Beginning	2. Insert at Middle/Position	3. Insert at End
+4. Display
+5. Exit
+Enter your choice: 3
+Enter data: 9
+
+
+1. Insert at Beginning	2. Insert at Middle/Position	3. Insert at End
+4. Display
+5. Exit
+Enter your choice: 4
+5 -> 10 -> 9 -> NULL
+
+
+1. Insert at Beginning	2. Insert at Middle/Position	3. Insert at End
+4. Display
+5. Exit
+Enter your choice: 5
+Exiting program.

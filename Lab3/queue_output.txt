@@ -1,0 +1,50 @@
+
+Queue operations :-
+1.Enqueue 2.Dequeue 3.Display 4.Exit
+Choice: 1
+Enter the element: 5
+
+Queue operations :-
+1.Enqueue 2.Dequeue 3.Display 4.Exit
+Choice: 1
+Enter the element: 8
+
+Queue operations :-
+1.Enqueue 2.Dequeue 3.Display 4.Exit
+Choice: 1
+Enter the element: 7
+
+Queue operations :-
+1.Enqueue 2.Dequeue 3.Display 4.Exit
+Choice: 3
+Queue elements : 5	8	7	
+
+Queue operations :-
+1.Enqueue 2.Dequeue 3.Display 4.Exit
+Choice: 1
+Enter the element: 5
+Queue Full
+
+Queue operations :-
+1.Enqueue 2.Dequeue 3.Display 4.Exit
+Choice: 2
+The element popped is 5
+
+Queue operations :-
+1.Enqueue 2.Dequeue 3.Display 4.Exit
+Choice: 2
+The element popped is 8
+
+Queue operations :-
+1.Enqueue 2.Dequeue 3.Display 4.Exit
+Choice: 2
+The element popped is 7
+
+Queue operations :-
+1.Enqueue 2.Dequeue 3.Display 4.Exit
+Choice: 2
+Queue empty
+
+Queue operations :-
+1.Enqueue 2.Dequeue 3.Display 4.Exit
+Choice: 4

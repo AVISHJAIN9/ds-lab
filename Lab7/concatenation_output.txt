@@ -1,0 +1,33 @@
+
+----- MENU -----
+1. Concatenate two linked list
+2. Reverse a linked list
+3. Sort a linked list
+4. Exit
+Enter your choice: 1
+
+---Concatenation---
+How many elements: 5
+Enter 5 elements: 1
+0
+2
+5
+6
+List 1 : 1 -> 0 -> 2 -> 5 -> 6
+
+How many elements: 3
+Enter 3 elements: 2
+6
+5
+List 2 : 2 -> 6 -> 5
+
+Concatenated list : 1 -> 0 -> 2 -> 5 -> 6 -> 2 -> 6 -> 5
+
+
+----- MENU -----
+1. Concatenate two linked list
+2. Reverse a linked list
+3. Sort a linked list
+4. Exit
+Enter your choice: 4
+Exiting the program

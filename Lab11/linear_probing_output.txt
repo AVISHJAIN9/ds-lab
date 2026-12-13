@@ -1,0 +1,46 @@
+Enter the size of Hash Table: 4
+
+----- HASHING OPERATIONS -----
+
+1. Insert Employee Key	2. Search Employee Key	3. Display Hash Table	4. Exit
+Enter your choice: 1
+Enter the 4-digit Employee Key: 5234
+Employee key 5234 inserted at address 2
+
+1. Insert Employee Key	2. Search Employee Key	3. Display Hash Table	4. Exit
+Enter your choice: 1
+Enter the 4-digit Employee Key: 5232
+Employee key 5232 inserted at address 0
+
+1. Insert Employee Key	2. Search Employee Key	3. Display Hash Table	4. Exit
+Enter your choice: 1
+Enter the 4-digit Employee Key: 8547
+Employee key 8547 inserted at address 3
+
+1. Insert Employee Key	2. Search Employee Key	3. Display Hash Table	4. Exit
+Enter your choice: 1
+Enter the 4-digit Employee Key: 6330
+Employee key 6330 inserted at address 1
+
+1. Insert Employee Key	2. Search Employee Key	3. Display Hash Table	4. Exit
+Enter your choice: 3
+
+Hash Table Contents:
+Address	Employee Key
+0	5232
+1	6330
+2	5234
+3	8547
+
+1. Insert Employee Key	2. Search Employee Key	3. Display Hash Table	4. Exit
+Enter your choice: 2
+Enter the Employee Key to search: 4152
+Employee key not found!
+
+1. Insert Employee Key	2. Search Employee Key	3. Display Hash Table	4. Exit
+Enter your choice: 2
+Enter the Employee Key to search: 8547
+Employee key 8547 found at address 3
+
+1. Insert Employee Key	2. Search Employee Key	3. Display Hash Table	4. Exit
+Enter your choice: 4

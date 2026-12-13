@@ -1,0 +1,60 @@
+Enter the number of nodes: 5
+Enter data of n nodes : 1
+4
+5
+2
+6
+
+Original linked list:
+1 -> 4 -> 5 -> 2 -> 6 -> NULL
+
+
+1. Delete from Beginning	2. Delete from Specified Position	3. Delete from End
+4. Display
+5. Exit
+Enter your choice: 1
+Deleted element: 1
+
+
+1. Delete from Beginning	2. Delete from Specified Position	3. Delete from End
+4. Display
+5. Exit
+Enter your choice: 2
+Enter position to delete: 3
+Deleted element: 2
+
+
+1. Delete from Beginning	2. Delete from Specified Position	3. Delete from End
+4. Display
+5. Exit
+Enter your choice: 3
+Deleted element: 6
+
+
+1. Delete from Beginning	2. Delete from Specified Position	3. Delete from End
+4. Display
+5. Exit
+Enter your choice: 4
+4 -> 5 -> NULL
+
+
+1. Delete from Beginning	2. Delete from Specified Position	3. Delete from End
+4. Display
+5. Exit
+Enter your choice: 2
+Enter position to delete: 4
+Invalid position!
+
+
+1. Delete from Beginning	2. Delete from Specified Position	3. Delete from End
+4. Display
+5. Exit
+Enter your choice: 4
+4 -> 5 -> NULL
+
+
+1. Delete from Beginning	2. Delete from Specified Position	3. Delete from End
+4. Display
+5. Exit
+Enter your choice: 5
+Exiting program.

@@ -1,0 +1,48 @@
+
+Stack operations
+1)Push	2)Pop	3)Peek	4)Display	5)Exit
+Enter your choice: 1
+Enter the value to Push: 5
+5 pushed into the stack.
+
+Stack operations
+1)Push	2)Pop	3)Peek	4)Display	5)Exit
+Enter your choice: 1
+Enter the value to Push: 8
+8 pushed into the stack.
+
+Stack operations
+1)Push	2)Pop	3)Peek	4)Display	5)Exit
+Enter your choice: 1
+Enter the value to Push: 6
+6 pushed into the stack.
+
+Stack operations
+1)Push	2)Pop	3)Peek	4)Display	5)Exit
+Enter your choice: 1
+Enter the value to Push: 3
+3 pushed into the stack.
+
+Stack operations
+1)Push	2)Pop	3)Peek	4)Display	5)Exit
+Enter your choice: 4
+Stack elements (TOP to BOTTOM):
+3
+6
+8
+5
+
+Stack operations
+1)Push	2)Pop	3)Peek	4)Display	5)Exit
+Enter your choice: 3
+Top element = 3
+
+Stack operations
+1)Push	2)Pop	3)Peek	4)Display	5)Exit
+Enter your choice: 2
+3 popped from the stack.
+
+Stack operations
+1)Push	2)Pop	3)Peek	4)Display	5)Exit
+Enter your choice: 5
+Exiting the program......

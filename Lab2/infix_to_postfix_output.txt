@@ -1,0 +1,11 @@
+Enter the infix expression :- a+b+c
+the postfix expression is ab+c+
+
+Enter the infix expression :- a^b^c
+the postfix expression is abc^^
+
+Enter the infix expression :- a*b+(c/d+(f/d))
+the postfix expression is ab*cd/fd/++
+
+Enter the infix expression :- a*b^c
+the postfix expression is abc^*

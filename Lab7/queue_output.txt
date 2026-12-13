@@ -1,0 +1,50 @@
+
+Queue operations
+1)Enqueue	2)Dequeue	3)Peek	4)Display	5)Exit
+Enter your choice: 1
+Enter the value to enqueue: 5
+5 inserted into the queue.
+
+Queue operations
+1)Enqueue	2)Dequeue	3)Peek	4)Display	5)Exit
+Enter your choice: 1
+Enter the value to enqueue: 6
+6 inserted into the queue.
+
+Queue operations
+1)Enqueue	2)Dequeue	3)Peek	4)Display	5)Exit
+Enter your choice: 1
+Enter the value to enqueue: 2
+2 inserted into the queue.
+
+Queue operations
+1)Enqueue	2)Dequeue	3)Peek	4)Display	5)Exit
+Enter your choice: 1
+Enter the value to enqueue: 4
+4 inserted into the queue.
+
+Queue operations
+1)Enqueue	2)Dequeue	3)Peek	4)Display	5)Exit
+Enter your choice: 4
+Queue elements (FRONT to REAR):
+5 -> 6 -> 2 -> 4 -> NULL
+
+Queue operations
+1)Enqueue	2)Dequeue	3)Peek	4)Display	5)Exit
+Enter your choice: 3
+Front element = 5
+
+Queue operations
+1)Enqueue	2)Dequeue	3)Peek	4)Display	5)Exit
+Enter your choice: 2
+5 deleted from the queue.
+
+Queue operations
+1)Enqueue	2)Dequeue	3)Peek	4)Display	5)Exit
+Enter your choice: 2
+6 deleted from the queue.
+
+Queue operations
+1)Enqueue	2)Dequeue	3)Peek	4)Display	5)Exit
+Enter your choice: 5
+Exiting the program.

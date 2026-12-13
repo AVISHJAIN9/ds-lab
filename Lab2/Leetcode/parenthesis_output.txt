@@ -1,0 +1,13 @@
+enter the expression :- {}
+True
+
+enter the expression :- []({})
+True
+
+enter the expression :- ]]
+False
+
+enter the expression :- (]{)(}
+False
+
+enter the expression :- 

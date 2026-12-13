@@ -1,0 +1,29 @@
+
+----- MENU -----
+1. Concatenate two linked list
+2. Reverse a linked list
+3. Sort a linked list
+4. Exit
+Enter your choice: 3
+
+---Sorting---
+How many elements: 7
+Enter 7 elements: 2
+0
+5
+1
+4
+7
+8
+Original list: 2 -> 0 -> 5 -> 1 -> 4 -> 7 -> 8
+
+Sorted list: 0 -> 1 -> 2 -> 4 -> 5 -> 7 -> 8
+
+
+----- MENU -----
+1. Concatenate two linked list
+2. Reverse a linked list
+3. Sort a linked list
+4. Exit
+Enter your choice: 4
+Exiting the program

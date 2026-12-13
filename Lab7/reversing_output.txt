@@ -1,0 +1,30 @@
+
+----- MENU -----
+1. Concatenate two linked list
+2. Reverse a linked list
+3. Sort a linked list
+4. Exit
+Enter your choice: 2
+
+---Reversing---
+How many elements: 8
+Enter 8 elements: 6
+3
+2
+5
+1
+4
+0
+7
+Original list: 6 -> 3 -> 2 -> 5 -> 1 -> 4 -> 0 -> 7
+
+Reversed list: 7 -> 0 -> 4 -> 1 -> 5 -> 2 -> 3 -> 6
+
+
+----- MENU -----
+1. Concatenate two linked list
+2. Reverse a linked list
+3. Sort a linked list
+4. Exit
+Enter your choice: 4
+Exiting the program

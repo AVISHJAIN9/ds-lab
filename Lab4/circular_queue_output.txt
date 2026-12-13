@@ -1,0 +1,48 @@
+Operations:-
+1)Enqueue	2)Dequeue	3)Display	4)Exit
+Enter choice :- 1
+
+Enter the element :- 2
+Element entered : 2
+
+1)Enqueue	2)Dequeue	3)Display	4)Exit
+Enter choice :- 1
+
+Enter the element :- 5
+Element entered : 5
+
+1)Enqueue	2)Dequeue	3)Display	4)Exit
+Enter choice :- 1
+
+Enter the element :- 20
+Element entered : 20
+
+1)Enqueue	2)Dequeue	3)Display	4)Exit
+Enter choice :- 3
+
+Circular display :- 
+2	5	20	
+1)Enqueue	2)Dequeue	3)Display	4)Exit
+Enter choice :- 1
+
+Enter the element :- 5
+
+Circular queue full!!
+
+1)Enqueue	2)Dequeue	3)Display	4)Exit
+Enter choice :- 2
+
+Element removed is 2
+
+1)Enqueue	2)Dequeue	3)Display	4)Exit
+Enter choice :- 2
+
+Element removed is 5
+
+1)Enqueue	2)Dequeue	3)Display	4)Exit
+Enter choice :- 2
+
+Element removed is 20
+
+1)Enqueue	2)Dequeue	3)Display	4)Exit
+Enter choice :- 4
